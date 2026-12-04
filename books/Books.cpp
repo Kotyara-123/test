@@ -59,9 +59,9 @@ int main()
 	cin >> n;
 	Booknote* books = new Booknote[n];
 	books[0] = {"Великий Гетсбі", Fiction, 140};
-	books[1] = {"Коротка історія часу", Science, 256};
-	books[2] = {"Історія України 11 клас", History, 316};
-	books[3] = { "1984", Fiction, 328 };
+	books[1] = {"Коротка історія часу", Science, 210};
+	books[2] = {"Історія України 11 клас", History, 120};
+	books[3] = { "1984", Fiction, 320 };
 
 	findbiggestbook(books, 4);
 	cout << "Всього сторінок: " << Countallpages(books, 4) << endl;
